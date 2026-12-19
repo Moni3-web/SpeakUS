@@ -1,0 +1,1069 @@
+{
+ "topics": [
+  {
+   "id": "intro",
+   "title": "Introducing yourself",
+   "titleBn": "নিজের পরিচয়",
+   "emoji": "👋",
+   "keywords": [
+    "introduce",
+    "introducing",
+    "myself",
+    "yourself",
+    "name",
+    "hello",
+    "meet",
+    "intro"
+   ],
+   "closing": "It was nice talking with you. Great job today!",
+   "turns": [
+    {
+     "bot": "Hello! What is your name?",
+     "options": [
+      {
+       "say": "My name is Sara, nice to meet you.",
+       "reply": "Nice to meet you too!"
+      },
+      {
+       "say": "I am Karim.",
+       "reply": "Great to meet you, Karim!"
+      },
+      {
+       "say": "Hello, my name is Nila.",
+       "reply": "Hello Nila, welcome!"
+      }
+     ]
+    },
+    {
+     "bot": "Where are you from?",
+     "options": [
+      {
+       "say": "I am from Bangladesh.",
+       "reply": "Bangladesh is a beautiful country."
+      },
+      {
+       "say": "Dhaka is my city.",
+       "reply": "Dhaka is a big city!"
+      },
+      {
+       "say": "I live in a small town near the river.",
+       "reply": "That sounds peaceful."
+      }
+     ]
+    },
+    {
+     "bot": "What do you do?",
+     "options": [
+      {
+       "say": "I study at a college.",
+       "reply": "That is great. Study hard!"
+      },
+      {
+       "say": "I work in a small company.",
+       "reply": "That sounds interesting."
+      },
+      {
+       "say": "Right now I am looking for a job.",
+       "reply": "I hope you find a good one."
+      }
+     ]
+    },
+    {
+     "bot": "Why do you want to learn English?",
+     "options": [
+      {
+       "say": "I want to speak with people from other countries.",
+       "reply": "That is a very good reason."
+      },
+      {
+       "say": "I need English for my work.",
+       "reply": "English is very useful at work."
+      },
+      {
+       "say": "I want to get a better job.",
+       "reply": "Good luck, you can do it!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "Food and restaurant",
+   "titleBn": "খাবার ও রেস্টুরেন্ট",
+   "emoji": "🍽️",
+   "keywords": [
+    "food",
+    "restaurant",
+    "eat",
+    "eating",
+    "dinner",
+    "lunch",
+    "breakfast",
+    "order",
+    "hungry",
+    "drink",
+    "meal",
+    "rice"
+   ],
+   "closing": "Thank you for visiting. Have a nice day!",
+   "turns": [
+    {
+     "bot": "Welcome! What would you like to eat?",
+     "options": [
+      {
+       "say": "I would like some chicken and rice, please.",
+       "reply": "Good choice!"
+      },
+      {
+       "say": "Can I have a bowl of soup?",
+       "reply": "Sure, the soup is very good."
+      },
+      {
+       "say": "I want a vegetable salad.",
+       "reply": "Fresh and healthy, great."
+      }
+     ]
+    },
+    {
+     "bot": "Would you like something to drink?",
+     "options": [
+      {
+       "say": "Yes, I would like a glass of water.",
+       "reply": "Of course."
+      },
+      {
+       "say": "I will have tea with milk, please.",
+       "reply": "Coming right up."
+      },
+      {
+       "say": "No, thank you. I am fine.",
+       "reply": "No problem."
+      }
+     ]
+    },
+    {
+     "bot": "How is your food?",
+     "options": [
+      {
+       "say": "It is very tasty, thank you.",
+       "reply": "I am happy you like it."
+      },
+      {
+       "say": "It is a little too hot.",
+       "reply": "Please be careful, it is fresh from the kitchen."
+      },
+      {
+       "say": "It needs more salt.",
+       "reply": "I will bring some salt."
+      }
+     ]
+    },
+    {
+     "bot": "Would you like anything else?",
+     "options": [
+      {
+       "say": "Just the bill, please.",
+       "reply": "Right away."
+      },
+      {
+       "say": "Yes, can I have some dessert?",
+       "reply": "We have ice cream and cake."
+      },
+      {
+       "say": "No, that was all. Thank you very much.",
+       "reply": "You are welcome!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "title": "My family",
+   "titleBn": "আমার পরিবার",
+   "emoji": "👨‍👩‍👧",
+   "keywords": [
+    "family",
+    "mother",
+    "father",
+    "brother",
+    "sister",
+    "parents",
+    "mom",
+    "dad",
+    "home"
+   ],
+   "closing": "Family is the most important thing. Well done!",
+   "turns": [
+    {
+     "bot": "Tell me about your family. How many people are in it?",
+     "options": [
+      {
+       "say": "There are five people in my family.",
+       "reply": "That is a nice number."
+      },
+      {
+       "say": "I have a small family, only four people.",
+       "reply": "Small families are easy to manage."
+      },
+      {
+       "say": "I live with my parents and my brother.",
+       "reply": "Living together is great."
+      }
+     ]
+    },
+    {
+     "bot": "What does your father do?",
+     "options": [
+      {
+       "say": "He works in a bank.",
+       "reply": "That is a good job."
+      },
+      {
+       "say": "He is a farmer and grows rice.",
+       "reply": "Farmers work very hard."
+      },
+      {
+       "say": "He is retired and stays at home.",
+       "reply": "I hope he is enjoying his rest."
+      }
+     ]
+    },
+    {
+     "bot": "And your mother?",
+     "options": [
+      {
+       "say": "My mother is a teacher.",
+       "reply": "Teachers are wonderful."
+      },
+      {
+       "say": "My mother takes care of our home.",
+       "reply": "That is a big job too."
+      },
+      {
+       "say": "My mother cooks the best food.",
+       "reply": "I would love to try it."
+      }
+     ]
+    },
+    {
+     "bot": "Do you have brothers or sisters?",
+     "options": [
+      {
+       "say": "I have one brother and one sister.",
+       "reply": "That sounds fun."
+      },
+      {
+       "say": "I am the youngest child in my family.",
+       "reply": "Maybe you get all the attention."
+      },
+      {
+       "say": "I have no brothers or sisters.",
+       "reply": "Then you must be close to your parents."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shopping",
+   "title": "Shopping",
+   "titleBn": "কেনাকাটা",
+   "emoji": "🛍️",
+   "keywords": [
+    "shopping",
+    "shop",
+    "buy",
+    "buying",
+    "market",
+    "store",
+    "clothes",
+    "price",
+    "shirt",
+    "shoes"
+   ],
+   "closing": "Thank you for shopping with us. Goodbye!",
+   "turns": [
+    {
+     "bot": "Hello! How can I help you?",
+     "options": [
+      {
+       "say": "I am looking for a blue shirt.",
+       "reply": "We have many blue shirts."
+      },
+      {
+       "say": "Do you have shoes for my size?",
+       "reply": "Let me check for you."
+      },
+      {
+       "say": "I want to buy a new bag.",
+       "reply": "Bags are over here."
+      }
+     ]
+    },
+    {
+     "bot": "What size do you need?",
+     "options": [
+      {
+       "say": "I need a medium size, please.",
+       "reply": "Here is a medium."
+      },
+      {
+       "say": "I think I am large.",
+       "reply": "Here you go, a large."
+      },
+      {
+       "say": "I do not know. Can you measure me?",
+       "reply": "Of course, one moment."
+      }
+     ]
+    },
+    {
+     "bot": "Here it is. Do you like it?",
+     "options": [
+      {
+       "say": "Yes, I like the color.",
+       "reply": "It looks very good on you."
+      },
+      {
+       "say": "It is too big for me.",
+       "reply": "Let me find a smaller one."
+      },
+      {
+       "say": "How much is it?",
+       "reply": "It is only five hundred taka."
+      }
+     ]
+    },
+    {
+     "bot": "Are you going to buy it?",
+     "options": [
+      {
+       "say": "Yes, I will take it.",
+       "reply": "Wonderful. Please pay at the desk."
+      },
+      {
+       "say": "Can you give me a discount?",
+       "reply": "I can take ten percent off."
+      },
+      {
+       "say": "No, thank you. I will think about it.",
+       "reply": "No problem. Come again soon."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "title": "Doctor and health",
+   "titleBn": "ডাক্তার ও স্বাস্থ্য",
+   "emoji": "🩺",
+   "keywords": [
+    "health",
+    "doctor",
+    "sick",
+    "ill",
+    "medicine",
+    "hospital",
+    "pain",
+    "fever",
+    "headache"
+   ],
+   "closing": "Take care of your health. See you soon!",
+   "turns": [
+    {
+     "bot": "Good morning. What is the problem today?",
+     "options": [
+      {
+       "say": "My head hurts a lot.",
+       "reply": "I am sorry to hear that."
+      },
+      {
+       "say": "I have a pain in my stomach.",
+       "reply": "Let me take a look."
+      },
+      {
+       "say": "My body feels very hot.",
+       "reply": "Let me check your temperature."
+      }
+     ]
+    },
+    {
+     "bot": "How long have you felt this way?",
+     "options": [
+      {
+       "say": "Since yesterday morning.",
+       "reply": "I see."
+      },
+      {
+       "say": "For about three days.",
+       "reply": "That is a little long."
+      },
+      {
+       "say": "It started last night.",
+       "reply": "Okay, thank you."
+      }
+     ]
+    },
+    {
+     "bot": "Are you taking any medicine?",
+     "options": [
+      {
+       "say": "No, I am not taking any medicine.",
+       "reply": "Good, that makes it easier."
+      },
+      {
+       "say": "I took some paracetamol this morning.",
+       "reply": "That is fine."
+      },
+      {
+       "say": "I am not sure. I will check.",
+       "reply": "Please do."
+      }
+     ]
+    },
+    {
+     "bot": "Please rest and drink a lot of water. Do you have any questions?",
+     "options": [
+      {
+       "say": "How many times a day should I take the medicine?",
+       "reply": "Take it three times a day after meals."
+      },
+      {
+       "say": "When can I go back to work?",
+       "reply": "After two days of rest."
+      },
+      {
+       "say": "No, thank you, doctor.",
+       "reply": "Get well soon."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "travel",
+   "title": "Travel and holidays",
+   "titleBn": "ভ্রমণ ও ছুটি",
+   "emoji": "✈️",
+   "keywords": [
+    "travel",
+    "trip",
+    "holiday",
+    "vacation",
+    "tour",
+    "journey",
+    "visit",
+    "beach",
+    "mountain"
+   ],
+   "closing": "Have a safe trip. Great speaking!",
+   "turns": [
+    {
+     "bot": "Where would you like to go on holiday?",
+     "options": [
+      {
+       "say": "I would like to visit the sea beach.",
+       "reply": "The sea is lovely in the morning."
+      },
+      {
+       "say": "I want to see the mountains.",
+       "reply": "Mountains are beautiful in the morning."
+      },
+      {
+       "say": "I want to travel to another country.",
+       "reply": "That sounds like a great adventure."
+      }
+     ]
+    },
+    {
+     "bot": "How will you travel there?",
+     "options": [
+      {
+       "say": "I will go by bus.",
+       "reply": "A bus is cheap and easy."
+      },
+      {
+       "say": "I want to take the train.",
+       "reply": "The train is comfortable."
+      },
+      {
+       "say": "I will fly if the ticket is cheap.",
+       "reply": "Flying is fast."
+      }
+     ]
+    },
+    {
+     "bot": "Who will go with you?",
+     "options": [
+      {
+       "say": "My family will come with me.",
+       "reply": "That will be fun."
+      },
+      {
+       "say": "I am going with my friends.",
+       "reply": "Friends make it fun."
+      },
+      {
+       "say": "I like to travel alone.",
+       "reply": "Alone is very peaceful."
+      }
+     ]
+    },
+    {
+     "bot": "What will you do there?",
+     "options": [
+      {
+       "say": "I will take many photos.",
+       "reply": "Great memories!"
+      },
+      {
+       "say": "I will try the local food.",
+       "reply": "Food is the best part of a trip."
+      },
+      {
+       "say": "I will relax and enjoy the weather.",
+       "reply": "You deserve a rest."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "weather",
+   "title": "Weather",
+   "titleBn": "আবহাওয়া",
+   "emoji": "⛅",
+   "keywords": [
+    "weather",
+    "rain",
+    "raining",
+    "rainy",
+    "hot",
+    "cold",
+    "sun",
+    "sunny",
+    "season",
+    "cloud"
+   ],
+   "closing": "Thanks for the chat about the weather!",
+   "turns": [
+    {
+     "bot": "How is the weather today?",
+     "options": [
+      {
+       "say": "It is very hot and sunny today.",
+       "reply": "Stay cool and drink water."
+      },
+      {
+       "say": "It is cloudy and a little cold.",
+       "reply": "Wear something warm."
+      },
+      {
+       "say": "It is raining outside.",
+       "reply": "Do not forget your umbrella."
+      }
+     ]
+    },
+    {
+     "bot": "What is your favorite season?",
+     "options": [
+      {
+       "say": "My favorite season is winter.",
+       "reply": "Winter is calm and nice."
+      },
+      {
+       "say": "I love the rainy season.",
+       "reply": "The rain feels fresh."
+      },
+      {
+       "say": "I like spring because it is not too hot.",
+       "reply": "Spring is lovely."
+      }
+     ]
+    },
+    {
+     "bot": "What do you like to do when it rains?",
+     "options": [
+      {
+       "say": "I like to stay home and drink tea.",
+       "reply": "Warm and comfortable."
+      },
+      {
+       "say": "I enjoy walking in the rain.",
+       "reply": "That sounds fun."
+      },
+      {
+       "say": "I watch a movie with my family.",
+       "reply": "A nice plan."
+      }
+     ]
+    },
+    {
+     "bot": "What will the weather be like tomorrow?",
+     "options": [
+      {
+       "say": "I think it will be sunny.",
+       "reply": "That would be nice."
+      },
+      {
+       "say": "Maybe we will get some rain.",
+       "reply": "Then take an umbrella."
+      },
+      {
+       "say": "I do not know. I will check my phone.",
+       "reply": "Good idea."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "title": "Work and job",
+   "titleBn": "কাজ ও চাকরি",
+   "emoji": "💼",
+   "keywords": [
+    "work",
+    "job",
+    "office",
+    "boss",
+    "business",
+    "company",
+    "career",
+    "manager"
+   ],
+   "closing": "Good luck at work. Well done!",
+   "turns": [
+    {
+     "bot": "What kind of work do you do?",
+     "options": [
+      {
+       "say": "I work in an office.",
+       "reply": "Office work can be busy."
+      },
+      {
+       "say": "I run a small shop.",
+       "reply": "Running a shop is hard work."
+      },
+      {
+       "say": "I am a computer programmer.",
+       "reply": "That is a great skill."
+      }
+     ]
+    },
+    {
+     "bot": "What time do you start work?",
+     "options": [
+      {
+       "say": "I start at nine in the morning.",
+       "reply": "That is a normal start."
+      },
+      {
+       "say": "I begin work at eight.",
+       "reply": "An early start!"
+      },
+      {
+       "say": "My time is different every day.",
+       "reply": "That must be hard."
+      }
+     ]
+    },
+    {
+     "bot": "Do you like your job?",
+     "options": [
+      {
+       "say": "Yes, I like my job very much.",
+       "reply": "That is wonderful."
+      },
+      {
+       "say": "It is okay, but I want to learn more.",
+       "reply": "Learning is important."
+      },
+      {
+       "say": "Not really. It is very stressful.",
+       "reply": "I am sorry. I hope it gets better."
+      }
+     ]
+    },
+    {
+     "bot": "What is your goal for the future?",
+     "options": [
+      {
+       "say": "I want to start my own business.",
+       "reply": "That is a big goal."
+      },
+      {
+       "say": "I want to become a manager.",
+       "reply": "You can do it."
+      },
+      {
+       "say": "I want to work in another country.",
+       "reply": "English will help you there."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "school",
+   "title": "School and study",
+   "titleBn": "স্কুল ও পড়াশোনা",
+   "emoji": "📚",
+   "keywords": [
+    "school",
+    "study",
+    "studying",
+    "student",
+    "teacher",
+    "class",
+    "university",
+    "college",
+    "exam",
+    "homework"
+   ],
+   "closing": "Keep studying hard. Great work today!",
+   "turns": [
+    {
+     "bot": "What do you study?",
+     "options": [
+      {
+       "say": "I study business at the university.",
+       "reply": "Business is useful."
+      },
+      {
+       "say": "I am in high school.",
+       "reply": "High school is a big step."
+      },
+      {
+       "say": "I am learning English at home.",
+       "reply": "Good for you!"
+      }
+     ]
+    },
+    {
+     "bot": "What is your favorite subject?",
+     "options": [
+      {
+       "say": "My favorite subject is math.",
+       "reply": "Math is great for the brain."
+      },
+      {
+       "say": "I like science the most.",
+       "reply": "Science explains the world."
+      },
+      {
+       "say": "I love reading stories and poems.",
+       "reply": "Stories are wonderful."
+      }
+     ]
+    },
+    {
+     "bot": "Is your teacher good?",
+     "options": [
+      {
+       "say": "Yes, my teacher is very kind.",
+       "reply": "Good teachers matter."
+      },
+      {
+       "say": "We get a lot of homework.",
+       "reply": "Homework helps you learn."
+      },
+      {
+       "say": "I learn a lot from her.",
+       "reply": "That is great."
+      }
+     ]
+    },
+    {
+     "bot": "How do you prepare for exams?",
+     "options": [
+      {
+       "say": "I study a little every day.",
+       "reply": "Little by little works."
+      },
+      {
+       "say": "I make notes and read them again.",
+       "reply": "Notes are a smart idea."
+      },
+      {
+       "say": "I practice with my friends.",
+       "reply": "Friends can help a lot."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "daily",
+   "title": "My daily routine",
+   "titleBn": "আমার দৈনন্দিন জীবন",
+   "emoji": "⏰",
+   "keywords": [
+    "daily",
+    "routine",
+    "day",
+    "morning",
+    "habit",
+    "habits",
+    "everyday",
+    "schedule"
+   ],
+   "closing": "That sounds like a nice day. Well done!",
+   "turns": [
+    {
+     "bot": "What time do you wake up?",
+     "options": [
+      {
+       "say": "I wake up at six in the morning.",
+       "reply": "That is a good time."
+      },
+      {
+       "say": "On Fridays I sleep until late.",
+       "reply": "Fridays are for resting."
+      },
+      {
+       "say": "I am awake before the sun comes up.",
+       "reply": "Wow, that is early!"
+      }
+     ]
+    },
+    {
+     "bot": "What do you eat for breakfast?",
+     "options": [
+      {
+       "say": "I eat bread and eggs.",
+       "reply": "A healthy start."
+      },
+      {
+       "say": "I usually have rice and vegetables.",
+       "reply": "That is a strong breakfast."
+      },
+      {
+       "say": "I only drink tea in the morning.",
+       "reply": "Tea is popular."
+      }
+     ]
+    },
+    {
+     "bot": "What do you do in the afternoon?",
+     "options": [
+      {
+       "say": "I go to work or school.",
+       "reply": "A busy time."
+      },
+      {
+       "say": "I cook lunch and clean the house.",
+       "reply": "That is a lot of work."
+      },
+      {
+       "say": "I rest for a little while.",
+       "reply": "A short rest is good."
+      }
+     ]
+    },
+    {
+     "bot": "What do you do before you sleep?",
+     "options": [
+      {
+       "say": "I read a book for half an hour.",
+       "reply": "Reading is relaxing."
+      },
+      {
+       "say": "I watch the news with my family.",
+       "reply": "That is a nice habit."
+      },
+      {
+       "say": "I check my phone and then sleep.",
+       "reply": "Do not stay up too late."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "friends",
+   "title": "Friends and free time",
+   "titleBn": "বন্ধু ও অবসর",
+   "emoji": "🎮",
+   "keywords": [
+    "friends",
+    "friend",
+    "hobby",
+    "hobbies",
+    "free",
+    "movie",
+    "movies",
+    "game",
+    "games",
+    "football",
+    "cricket",
+    "music",
+    "play"
+   ],
+   "closing": "Friends make life better. Great job!",
+   "turns": [
+    {
+     "bot": "What do you like to do in your free time?",
+     "options": [
+      {
+       "say": "I like to play football with friends.",
+       "reply": "That sounds like fun."
+      },
+      {
+       "say": "I enjoy listening to music.",
+       "reply": "Music is relaxing."
+      },
+      {
+       "say": "I like watching movies at home.",
+       "reply": "Movies are a good way to learn."
+      }
+     ]
+    },
+    {
+     "bot": "Who is your best friend?",
+     "options": [
+      {
+       "say": "The boy next door is my closest friend.",
+       "reply": "It is nice to live close."
+      },
+      {
+       "say": "We were in the same class at school.",
+       "reply": "School friends are special."
+      },
+      {
+       "say": "My brother is also my best friend.",
+       "reply": "That is lovely."
+      }
+     ]
+    },
+    {
+     "bot": "How often do you meet your friends?",
+     "options": [
+      {
+       "say": "We meet every weekend.",
+       "reply": "That is a good plan."
+      },
+      {
+       "say": "I see them once a week.",
+       "reply": "That is nice."
+      },
+      {
+       "say": "We talk on the phone every day.",
+       "reply": "Good friends stay in touch."
+      }
+     ]
+    },
+    {
+     "bot": "What will you do together next time?",
+     "options": [
+      {
+       "say": "We will go to the park.",
+       "reply": "A park is a great place."
+      },
+      {
+       "say": "We will have dinner together.",
+       "reply": "That sounds tasty."
+      },
+      {
+       "say": "We will watch a cricket match.",
+       "reply": "That will be exciting."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "transport",
+   "title": "Bus and city life",
+   "titleBn": "বাস ও শহর",
+   "emoji": "🚌",
+   "keywords": [
+    "bus",
+    "buses",
+    "road",
+    "transport",
+    "traffic",
+    "rickshaw",
+    "train",
+    "taxi",
+    "city",
+    "ride",
+    "street"
+   ],
+   "closing": "Thanks for talking about the city. Well done!",
+   "turns": [
+    {
+     "bot": "How do you go to work or school?",
+     "options": [
+      {
+       "say": "I go by bus every day.",
+       "reply": "Buses are very busy."
+      },
+      {
+       "say": "I take a rickshaw.",
+       "reply": "That is a nice way to travel."
+      },
+      {
+       "say": "I walk because it is close.",
+       "reply": "Walking is good for health."
+      }
+     ]
+    },
+    {
+     "bot": "How long does it take?",
+     "options": [
+      {
+       "say": "It is about half an hour away.",
+       "reply": "That is not too long."
+      },
+      {
+       "say": "One hour, because of the traffic.",
+       "reply": "That is a long time."
+      },
+      {
+       "say": "Only ten minutes on foot.",
+       "reply": "That is very quick."
+      }
+     ]
+    },
+    {
+     "bot": "Is the traffic bad in your city?",
+     "options": [
+      {
+       "say": "Yes, it is terrible every day.",
+       "reply": "I am sorry to hear that."
+      },
+      {
+       "say": "Only in the morning and evening.",
+       "reply": "Rush hour is hard."
+      },
+      {
+       "say": "No, my area is quiet.",
+       "reply": "You are lucky."
+      }
+     ]
+    },
+    {
+     "bot": "How can we make the city better?",
+     "options": [
+      {
+       "say": "We need more buses and trains.",
+       "reply": "Good public transport helps."
+      },
+      {
+       "say": "We should have clean and safe roads.",
+       "reply": "That is important."
+      },
+      {
+       "say": "People should follow the traffic rules.",
+       "reply": "I agree."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

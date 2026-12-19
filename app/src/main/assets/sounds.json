@@ -1,0 +1,349 @@
+{
+ "sounds": [
+  {
+   "id": "th-voiceless",
+   "symbol": "θ",
+   "title": "think, three (th)",
+   "bnCompare": "বাংলায় এই ধ্বনি নেই। বাঙালিরা সাধারণত 'থ' (থালা-র থ) বলে ফেলেন, যেখানে জিভ দাঁতে ঠোক্কর দেয়।",
+   "howTo": "জিভের ডগা উপরের ও নিচের দাঁতের মাঝে হালকা রাখুন। গলায় কাঁপুনি দেবেন না, শুধু জিভ ও দাঁতের ফাঁক দিয়ে একটানা বাতাস ছাড়ুন।",
+   "mistake": "think-কে 'থিংক' (ঠোক্কর দিয়ে) বা 'সিংক' বলা। ঠোক্কর নয়, একটানা বাতাস।",
+   "words": [
+    "think",
+    "thank",
+    "three",
+    "thing",
+    "month",
+    "both",
+    "tooth",
+    "mouth"
+   ],
+   "pairs": [
+    [
+     "think",
+     "sink"
+    ],
+    [
+     "three",
+     "tree"
+    ],
+    [
+     "thank",
+     "tank"
+    ]
+   ]
+  },
+  {
+   "id": "th-voiced",
+   "symbol": "ð",
+   "title": "this, that (th)",
+   "bnCompare": "বাংলায় এই ধ্বনিও নেই। অনেকে 'দ' (দাদা-র দ) বলে ফেলেন, যেখানে জিভ দাঁতে ঠেকে যায়।",
+   "howTo": "জিভের অবস্থান /θ/-এর মতোই (দুই দাঁতের মাঝে), কিন্তু এবার গলায় কাঁপুনি দিন। গলায় হাত রাখলে কাঁপুনি টের পাবেন। শব্দ একটানা, ঠোক্কর নেই।",
+   "mistake": "this → 'দিস', that → 'দ্যাট', they → 'দে' (জিভ ঠুকে)।",
+   "words": [
+    "this",
+    "that",
+    "the",
+    "they",
+    "mother",
+    "brother",
+    "with",
+    "other"
+   ],
+   "pairs": [
+    [
+     "they",
+     "day"
+    ],
+    [
+     "then",
+     "den"
+    ],
+    [
+     "there",
+     "dare"
+    ]
+   ]
+  },
+  {
+   "id": "v",
+   "symbol": "v",
+   "title": "very, voice (v)",
+   "bnCompare": "বাংলা 'ভ' আসলে শ্বাসের ঝাপটাযুক্ত ধ্বনি। ইংরেজি v হলো ঠোঁট-দাঁতের ঘষা ধ্বনি, ঝাপটা নেই।",
+   "howTo": "নিচের ঠোঁটে উপরের সামনের দাঁত হালকা ছুঁয়ে গলায় কাঁপুনিসহ বাতাস ছাড়ুন। দুই ঠোঁট একসঙ্গে লাগবে না।",
+   "mistake": "very → 'ভেরি' বা 'বেরি'; voice → 'ভয়েস' (ঝাপটাসহ)।",
+   "words": [
+    "very",
+    "voice",
+    "visit",
+    "have",
+    "love",
+    "live",
+    "move",
+    "over"
+   ],
+   "pairs": [
+    [
+     "very",
+     "berry"
+    ],
+    [
+     "vest",
+     "best"
+    ],
+    [
+     "van",
+     "ban"
+    ]
+   ]
+  },
+  {
+   "id": "w",
+   "symbol": "w",
+   "title": "water, want (w)",
+   "bnCompare": "বাংলা 'ও' বা 'ওয়' ধ্বনির কাছাকাছি, কিন্তু অনেকে w-কে v বা 'ভ' বানিয়ে ফেলেন।",
+   "howTo": "ঠোঁট গোল করুন, যেন 'উ' বলবেন, তারপর দ্রুত পরের স্বরে যান। দাঁত ঠোঁট ছোঁবে না।",
+   "mistake": "west ও vest, wine ও vine একই বলা; water → 'ভাটার'।",
+   "words": [
+    "water",
+    "want",
+    "week",
+    "work",
+    "window",
+    "would",
+    "one",
+    "wait"
+   ],
+   "pairs": [
+    [
+     "west",
+     "vest"
+    ],
+    [
+     "wine",
+     "vine"
+    ],
+    [
+     "wet",
+     "vet"
+    ]
+   ]
+  },
+  {
+   "id": "z",
+   "symbol": "z",
+   "title": "zoo, easy (z)",
+   "bnCompare": "বাংলায় আলাদা z নেই। 'জ' (জাহাজ-এর জ) হলো ঠোক্কর-মেশানো ধ্বনি, ইংরেজি z তা নয়।",
+   "howTo": "s বলার জায়গায় জিভ রাখুন, তারপর গলায় কাঁপুনি দিয়ে মৌমাছির গুনগুনের মতো একটানা শব্দ করুন। জিভ কোথাও ঠুকবে না।",
+   "mistake": "zoo → 'জু' (ঠোক্কর দিয়ে), easy → 'ইজি'; dogs, friends-এর শেষের s-কে স না করে z বলতে হবে।",
+   "words": [
+    "zoo",
+    "zero",
+    "easy",
+    "is",
+    "was",
+    "music",
+    "busy",
+    "dogs"
+   ],
+   "pairs": [
+    [
+     "zoo",
+     "sue"
+    ],
+    [
+     "zip",
+     "sip"
+    ],
+    [
+     "buzz",
+     "bus"
+    ]
+   ]
+  },
+  {
+   "id": "s-sh",
+   "symbol": "s / ʃ",
+   "title": "see / she (s, sh)",
+   "bnCompare": "বাংলায় শ, ষ, স সাধারণত একই 'শ'-এর মতো শোনায়, তাই ইংরেজির s আর sh গুলিয়ে যায়।",
+   "howTo": "s: ঠোঁট ছড়ানো, জিভের ডগা দাঁতের পেছনে, সরু তীক্ষ্ণ হিস। sh: ঠোঁট গোল ও সামনে বাড়ানো, জিভ একটু পেছনে, চওড়া নরম শব্দ।",
+   "mistake": "see → 'শি', sun → 'শান', sip ও ship একই বলা।",
+   "words": [
+    "see",
+    "sit",
+    "sun",
+    "class",
+    "she",
+    "ship",
+    "shop",
+    "fish"
+   ],
+   "pairs": [
+    [
+     "see",
+     "she"
+    ],
+    [
+     "sip",
+     "ship"
+    ],
+    [
+     "sell",
+     "shell"
+    ]
+   ]
+  },
+  {
+   "id": "r",
+   "symbol": "r",
+   "title": "red, right (r)",
+   "bnCompare": "বাংলা 'র' তৈরি হয় জিভের ডগা দিয়ে মাড়িতে হালকা ঠোক্কর দিয়ে। ইংরেজি r-এ জিভ কোথাও ছোঁয় না।",
+   "howTo": "জিভ পেছনের দিকে গুটিয়ে বা উঁচু করে রাখুন, কিন্তু মুখের ছাদ ছোঁবেন না। ঠোঁট সামান্য গোল। car, hard-এর মতো শব্দের শেষেও r পরিষ্কার বলুন।",
+   "mistake": "red → 'রেড' (ঠোক্কর দিয়ে র), car → 'কা' (শেষের r বাদ)।",
+   "words": [
+    "red",
+    "right",
+    "run",
+    "read",
+    "car",
+    "very",
+    "hard",
+    "word"
+   ],
+   "pairs": [
+    [
+     "right",
+     "light"
+    ],
+    [
+     "red",
+     "led"
+    ],
+    [
+     "road",
+     "load"
+    ]
+   ]
+  },
+  {
+   "id": "i-ee",
+   "symbol": "ɪ / iː",
+   "title": "ship / sheep (short i, long ee)",
+   "bnCompare": "বাংলায় হ্রস্ব ই ও দীর্ঘ ঈ-এর উচ্চারণে আলাদা দৈর্ঘ্য নেই, তাই ship আর sheep একই শোনায়।",
+   "howTo": "ship: ছোট, ঢিলেঢালা, ঠোঁট নরম। sheep: লম্বা, টান-টান, ঠোঁট ছড়ানো, যেন হাসছেন।",
+   "mistake": "live ও leave, sit ও seat একই বলা।",
+   "words": [
+    "ship",
+    "sit",
+    "bit",
+    "live",
+    "sheep",
+    "seat",
+    "beat",
+    "leave"
+   ],
+   "pairs": [
+    [
+     "ship",
+     "sheep"
+    ],
+    [
+     "sit",
+     "seat"
+    ],
+    [
+     "live",
+     "leave"
+    ]
+   ]
+  },
+  {
+   "id": "ae",
+   "symbol": "æ",
+   "title": "cat, bad (short a)",
+   "bnCompare": "ইংরেজি æ অনেকটা বাংলা 'অ্যা' (যেমন 'অ্যাপ', 'ব্যাট')-এর কাছাকাছি। অনেকে e (bed) বা 'আ' বলে ফেলেন।",
+   "howTo": "মুখ বেশ খুলে জিভ নিচে ও সামনে রাখুন। 'অ্যা' ধ্বনিটা একটু লম্বা করে বলুন।",
+   "mistake": "bad → 'বেড' (bed), man → 'মেন', hand → 'হান্ড'।",
+   "words": [
+    "cat",
+    "bad",
+    "man",
+    "hand",
+    "apple",
+    "happy",
+    "black",
+    "back"
+   ],
+   "pairs": [
+    [
+     "bad",
+     "bed"
+    ],
+    [
+     "man",
+     "men"
+    ],
+    [
+     "pat",
+     "pet"
+    ]
+   ]
+  },
+  {
+   "id": "clusters",
+   "symbol": "sk-",
+   "title": "school, asked (no extra vowel)",
+   "bnCompare": "বাংলায় শব্দের শুরুতে s+ব্যঞ্জন প্রায়ই স্বর জুড়ে নেয় (school → 'ইস্কুল', station → 'ইস্টিশন')। শেষের জোড়া ব্যঞ্জনেও স্বর ঢোকে (film → 'ফিলিম')।",
+   "howTo": "কোনো বাড়তি স্বর না জুড়ে ব্যঞ্জনগুলো একসঙ্গে বলুন: s-k-ool। শেষে: ask-t, hel-p। ধীরে শুরু করে গতি বাড়ান।",
+   "mistake": "school → 'ইস্কুল', film → 'ফিলিম', asked → 'আস্কেড'।",
+   "words": [
+    "school",
+    "street",
+    "spring",
+    "asked",
+    "next",
+    "world",
+    "help",
+    "film"
+   ],
+   "pairs": []
+  },
+  {
+   "id": "schwa",
+   "symbol": "ə",
+   "title": "about, banana (weak vowel)",
+   "bnCompare": "বাংলায় প্রতিটি অক্ষর মোটামুটি সমান জোরে বলা হয়। ইংরেজিতে জোরহীন স্বর খুব ছোট ও দুর্বল 'আ' হয়ে যায়।",
+   "howTo": "জোরহীন অক্ষরে মুখ প্রায় না খুলে খুব ছোট, ঢিলে 'আ' বলুন। about = ə-BOUT (প্রথম অংশ খুব ছোট), banana = bə-NAN-ə।",
+   "mistake": "প্রতিটি অক্ষর পুরো খুলে বলা, যেমন 'আ-বাউট', 'ফ্যা-মি-লি'।",
+   "words": [
+    "about",
+    "again",
+    "banana",
+    "today",
+    "family",
+    "support",
+    "problem",
+    "system"
+   ],
+   "pairs": []
+  },
+  {
+   "id": "stress",
+   "symbol": "ˈ",
+   "title": "word stress",
+   "bnCompare": "বাংলায় সাধারণত শব্দের প্রথম অক্ষরে হালকা জোর পড়ে। ইংরেজিতে জোর শব্দভেদে আলাদা অক্ষরে পড়ে, আর জোর ভুল জায়গায় পড়লে শব্দ বুঝতে অসুবিধা হয়।",
+   "howTo": "জোরযুক্ত অক্ষর বেশি জোরে, বেশি লম্বা ও একটু উঁচু সুরে বলুন: HO-tel নয়, ho-TEL; com-PU-ter; im-POR-tant; ba-NA-na; to-DAY।",
+   "mistake": "hotel → 'হোটেল' (প্রথমে জোর), banana → সব অক্ষর সমান জোরে।",
+   "words": [
+    "hotel",
+    "computer",
+    "important",
+    "banana",
+    "today",
+    "police",
+    "again",
+    "family"
+   ],
+   "pairs": []
+  }
+ ]
+}
